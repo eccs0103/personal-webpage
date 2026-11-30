@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "7f199e478e3b75c3f49170dca1b828a801fe32e9",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794849188000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "dbfe3bb3056ddf0d72c6b42c6ff8384e4bd4ce46",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794849194000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "a240a53307cf62b1d279955e815e072ba841d338",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/elements",
@@ -778,6 +760,15 @@
 		"$type": "GitHubReleaseActivity"
 	},
 	{
+		"sha": "3d847052e0c52bdaa08085e488ad06d362711ed2",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795919999000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "d8e56d6f32821a62803406084a3ca26c4c1d39a9",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
@@ -829,5 +820,27 @@
 		"platform": "Steam",
 		"timestamp": 1795981118000,
 		"$type": "SteamAchievementActivity"
+	},
+	{
+		"title": "3.10.1",
+		"tag_name": "3.10.1",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795996195000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "3.1.1",
+		"tag_name": "3.1.1",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795996215000,
+		"$type": "GitHubReleaseActivity"
 	}
 ]
