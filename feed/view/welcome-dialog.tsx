@@ -1,7 +1,7 @@
 "use strict";
 
 import "adaptive-extender/web";
-import { type MouseEvent, type ReactElement } from "react";
+import { type ReactElement } from "react";
 import { AnalyticsService } from "../../environment/services/analytics-service.js";
 import { WelcomeAction } from "../models/welcome-action.js";
 import { Description, useModal } from "./view-builders.js";
@@ -46,13 +46,8 @@ export function WelcomeDialog({ open, changelog, onProfiles, onFilters, onTheme,
 		onClose();
 	};
 
-	const dismiss = (event: MouseEvent<HTMLDialogElement>): void => {
-		if (event.target !== event.currentTarget) return;
-		choose("dismiss");
-	};
-
 	return (
-		<dialog id="welcome" ref={refDialog} className="layer rounded flex column" translate="yes" onClick={dismiss} onClose={event => onClose()}>
+		<dialog id="welcome" ref={refDialog} className="layer rounded flex column" translate="yes" closedby="any" onClose={event => onClose()}>
 			<div className="welcome-header flex column with-gap with-padding large-padding" translate="yes">
 				<strong className="welcome-title font-larger-2" translate="yes">Hi! This is a live feed of what I'm up to</strong>
 				<Description text="A few things here are easy to miss:" className="welcome-subtitle font-smaller-2" />

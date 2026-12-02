@@ -1,7 +1,7 @@
 "use strict";
 
 import "adaptive-extender/web";
-import { Fragment, type MouseEvent, type ReactElement, useState } from "react";
+import { Fragment, type ReactElement, useState } from "react";
 import { type ChangelogEntry } from "../models/changelog.js";
 import { TextExpert } from "../services/text-expert.js";
 import { useModal } from "./view-builders.js";
@@ -23,16 +23,11 @@ export function ChangelogDialog({ entries, session, open, onClose }: ChangelogDi
 		onClose();
 	};
 
-	const dismiss = (event: MouseEvent<HTMLDialogElement>): void => {
-		if (event.target !== event.currentTarget) return;
-		close();
-	};
-
 	const entry = entries.at(index);
 	const remaining = entries.length - index - 1;
 
 	return (
-		<dialog id="changelog" ref={refDialog} className="layer rounded flex column" translate="yes" onClick={dismiss} onClose={event => close()}>
+		<dialog id="changelog" ref={refDialog} className="layer rounded flex column" translate="yes" closedby="any" onClose={event => close()}>
 			{entry !== undefined && <Fragment key={`${session}:${index}`}>
 				<div className="changelog-header with-padding large-padding" translate="yes">
 					<strong className="font-larger-2" translate="yes">{`Update · ${entry.date.toLocaleDateString()}`}</strong>

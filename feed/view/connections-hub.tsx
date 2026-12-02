@@ -2,7 +2,7 @@
 
 import "adaptive-extender/web";
 import { URI } from "adaptive-extender/web";
-import { type MouseEvent, type ReactElement } from "react";
+import { type ReactElement } from "react";
 import { type Platform } from "../models/configuration.js";
 import { Description, ExternalIcon, ExternalLink, Icon, useModal } from "./view-builders.js";
 
@@ -19,11 +19,6 @@ export interface ConnectionsHubProps {
 
 export function ConnectionsHub({ platforms, preferences, open, onToggle, onClose }: ConnectionsHubProps): ReactElement {
 	const refDialog = useModal(open);
-
-	const dismiss = (event: MouseEvent<HTMLDialogElement>): void => {
-		if (event.target !== event.currentTarget) return;
-		onClose();
-	};
 
 	const rules: string[] = [];
 	const rows: ReactElement[] = [];
@@ -49,7 +44,7 @@ export function ConnectionsHub({ platforms, preferences, open, onToggle, onClose
 	}
 
 	return (
-		<dialog id="connections-hub" ref={refDialog} className="layer rounded flex column" translate="yes" onClick={dismiss} onClose={event => onClose()}>
+		<dialog id="connections-hub" ref={refDialog} className="layer rounded flex column" translate="yes" closedby="any" onClose={event => onClose()}>
 			<style>{rules.join("\n")}</style>
 			{rows}
 		</dialog>

@@ -1,7 +1,7 @@
 "use strict";
 
 import "adaptive-extender/web";
-import { Fragment, type MouseEvent, type ReactElement } from "react";
+import { Fragment, type ReactElement } from "react";
 import { type Platform } from "../models/configuration.js";
 import { Description, ExternalIcon, ExternalLink, useModal } from "./view-builders.js";
 
@@ -17,13 +17,8 @@ export interface PlatformMenuProps {
 export function PlatformMenu({ platform, open, onHide, onHub, onClose }: PlatformMenuProps): ReactElement {
 	const refDialog = useModal(open);
 
-	const dismiss = (event: MouseEvent<HTMLDialogElement>): void => {
-		if (event.target !== event.currentTarget) return;
-		onClose();
-	};
-
 	return (
-		<dialog id="platform-menu" ref={refDialog} className="layer rounded flex column" translate="yes" onClick={dismiss} onClose={event => onClose()}>
+		<dialog id="platform-menu" ref={refDialog} className="layer rounded flex column" translate="yes" closedby="any" onClose={event => onClose()}>
 			{platform !== null && <Fragment key={platform.name}>
 				<div className="platform-menu-header with-padding large-padding" translate="yes">
 					<strong className="platform-menu-title" translate="no">{platform.name}</strong>
