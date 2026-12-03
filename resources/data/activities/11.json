@@ -871,6 +871,51 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
+		"sha": "060a705edeefea8893b51759677415efde1ae735",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/vscode-quartz",
+		"repository": "vscode-quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157325000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "0069b904a8831523be7aa7450210f23fd2a43eeb",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157473000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "8273d46423869837c78241fc1454aa5e16cfe0cd",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157478000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "585ccd4841b2557a80977f1ccd9ac4c018adec8c",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157484000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "e5324ae8d3f2de5013ed9542917297eb4c933c4e",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157495000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "4c3085fffff39c9daa93d183ba72cdd3bdfa23ae",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -878,36 +923,5 @@
 		"platform": "GitHub",
 		"timestamp": 1796157502000,
 		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "2f55b53dc9528fe780eaf31bc4f4b5e9b37a9689",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157518000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"title": "0.7.0",
-		"tag_name": "0.7.0",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796158779000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"title": "0.8.1",
-		"tag_name": "0.8.1",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796159165000,
-		"$type": "GitHubReleaseActivity"
 	}
 ]
