@@ -49,6 +49,24 @@
 		"$type": "GitHubReleaseActivity"
 	},
 	{
+		"sha": "96df9cd3b0abeeaa23a452030ce3bc052a777dc8",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/personal-webpage",
+		"repository": "personal-webpage",
+		"platform": "GitHub",
+		"timestamp": 1796248183000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "b74254236befbdc6867c94b0aad1ce1515d75ab0",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cheatsheet",
+		"repository": "cheatsheet",
+		"platform": "GitHub",
+		"timestamp": 1796248762000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "47e58cb2849aeac72e3abf959cf5d062ee0fad8d",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
