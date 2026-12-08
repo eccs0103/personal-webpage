@@ -1,99 +1,5 @@
 [
 	{
-		"sha": "2f55b53dc9528fe780eaf31bc4f4b5e9b37a9689",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157518000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"title": "0.7.0",
-		"tag_name": "0.7.0",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796158779000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"title": "0.8.1",
-		"tag_name": "0.8.1",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796159165000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"sha": "96df9cd3b0abeeaa23a452030ce3bc052a777dc8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1796248183000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "b74254236befbdc6867c94b0aad1ce1515d75ab0",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1796248762000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "47e58cb2849aeac72e3abf959cf5d062ee0fad8d",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1796249268000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "4f190e715bca4dfa919bb6844ff55d0e5a203093",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1796250297000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "da7158dc815ed7ed18f6960d8423afd86cf88d09",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796324773000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "8cb8275443f7be60dd855f084be72a3356bf3c38",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796324780000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "5cb407dbc3b5a6d80d1b5a72b48dbfd3398260fc",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796324808000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "616d3942384162860362773615a47aedd7c6191f",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -130,5 +36,15 @@
 		"platform": "Spotify",
 		"timestamp": 1796463761000,
 		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"file_name": "46.jpg",
+		"media_type": "photo",
+		"content": "I'm his 1st connection. Do you think he'll give me a discount on my first contract?",
+		"channel_id": -1003471238866,
+		"message_id": 46,
+		"platform": "Telegram",
+		"timestamp": 1796666134000,
+		"$type": "TelegramMediaPostActivity"
 	}
 ]
