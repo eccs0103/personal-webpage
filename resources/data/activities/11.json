@@ -1,203 +1,5 @@
 [
 	{
-		"sha": "c01c9eb1313e4bcd981ac3c6db60be6a98208079",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794954021000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "c01c9eb1313e4bcd981ac3c6db60be6a98208079",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794954047000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "60c144f8688c4fd734a0574cc4bd7b428f661426",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1794954183000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "0becba578cd75c6fde6d1e34bb47db0759774b28",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955593000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "eab26d531e5575da23cddbbf9f4ffe4dc80f1ef9",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955598000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "16355383e7d4e551f70174e10fe5066e00a9160e",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955603000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "d674794a2ae5cd6fd147de4403a8b3bb74f2176d",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955607000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "76dfcb8ef67247e81d22ab1384016b17ecf568f7",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955616000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "63571d2d236da162c03a401e307255f47eea1112",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955620000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "b8b91f6c61a7c7dd7a543ba0758d444304ad9a14",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794956189000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "f8034d1c12c60d27cca8169094a689ac2d13093c",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cli-navigator",
-		"repository": "cli-navigator",
-		"platform": "GitHub",
-		"timestamp": 1794958558000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "a42cc376e336f58022ef5d13dd9fe3d3768814e8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/claude-cli-status-line",
-		"repository": "claude-cli-status-line",
-		"platform": "GitHub",
-		"timestamp": 1794958793000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "502fa44ae11e710f1d9705594aee807875223499",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794958823000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "3d3d4668a05a813ba7fc4815be25161c7cfd0013",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1794958848000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "562f204a3e2673e647d896dc1275dcd218147a3a",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794958892000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "502fa44ae11e710f1d9705594aee807875223499",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794958933000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "f63e8aa7ceedb09f507a09be62656f97f9d3ca03",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1794985616000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "4850ce10b4be63441d883e7670ad4e77b9c20ee4",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1794986021000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "f9904ad2a60f51064ae9e70c6f425672db89edac",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1794986651000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "666f3a112a85ed754afd6d6824fc2d4263710eb4",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1794986656000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "a43c8014da173a2a2392fc5378d4ca846b383e4f",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1794986660000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "8f98e913fe6165fbd280f46e4cf3ca2942bde6f1",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794987391000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "0a48389d836ffa3e6f3fd1e48475643734be924f",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/elements",
@@ -927,5 +729,53 @@
 		"platform": "GitHub",
 		"timestamp": 1796324808000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "616d3942384162860362773615a47aedd7c6191f",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796324818000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "883724e18b41311cfced7caa252329241efacdf6",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796420232000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "b943052e3b37f0d98ad88367818a9d72c47b41e7",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1796425267000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "Story of a Warrior",
+		"artists": [
+			"John Michael Howell"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b273f44706e1b5447ceaa56b4dc8",
+		"url": "https://open.spotify.com/track/2u21IsdmCsny4R64kxI6E4",
+		"platform": "Spotify",
+		"timestamp": 1796463761000,
+		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"file_name": "46.jpg",
+		"media_type": "photo",
+		"content": "😇",
+		"channel_id": -1003471238866,
+		"message_id": 46,
+		"platform": "Telegram",
+		"timestamp": 1796666134000,
+		"$type": "TelegramMediaPostActivity"
 	}
 ]
