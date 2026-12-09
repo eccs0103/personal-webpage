@@ -262,33 +262,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "fc9856db12ec0adecb178d57105c74498248d491",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1794080074000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "0d3c98fb15edd6b797e8755e8f2763b54bf43eff",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794080136000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "aa4c416ad079d8e3392850cfc5fde1395e7bb72f",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cli-navigator",
-		"repository": "cli-navigator",
-		"platform": "GitHub",
-		"timestamp": 1794081620000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"package": "cli-navigator",
 		"version": "0.1.1",
 		"description": "Chainable scene-navigation system for CLI apps",
@@ -305,15 +278,6 @@
 		"platform": "npm",
 		"timestamp": 1794081889766,
 		"$type": "NpmPublishActivity"
-	},
-	{
-		"sha": "e3be380374cf07325197611525410d011b68b6b1",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794081989000,
-		"$type": "GitHubPushActivity"
 	},
 	{
 		"sha": "41ecdfae5bda2998b545a10341f93fb00420aabc",
@@ -334,30 +298,12 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "6edfa1f22bbb7f8fc186f1718dea75fe53001973",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1794082595000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "66c5336a3db281488de07d4bcfc125fd82cba2e1",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
 		"repository": "visualizer",
 		"platform": "GitHub",
 		"timestamp": 1794082681000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "ff9d826c468e5c4912d373006e9bfd320ac76245",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1794094682000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -923,6 +869,62 @@
 		"repository": "visualizer",
 		"platform": "GitHub",
 		"timestamp": 1794987391000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "0a48389d836ffa3e6f3fd1e48475643734be924f",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795042240000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "0a48389d836ffa3e6f3fd1e48475643734be924f",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795042459000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "3.0.0",
+		"tag_name": "3.0.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795042496000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"name": "remaster",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795046296000,
+		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"sha": "110556db7134d752ca2cb83015536402f93d570a",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/personal-webpage",
+		"repository": "personal-webpage",
+		"platform": "GitHub",
+		"timestamp": 1795088096000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "1f40dc2a1ba695afe62eddc103280ab9e8f577ab",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cheatsheet",
+		"repository": "cheatsheet",
+		"platform": "GitHub",
+		"timestamp": 1795088182000,
 		"$type": "GitHubPushActivity"
 	}
 ]
