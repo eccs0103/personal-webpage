@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "a0c3cd9eb92dae801583d733a35cc25741ee2bb4",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/claude-cli-status-line",
-		"repository": "claude-cli-status-line",
-		"platform": "GitHub",
-		"timestamp": 1795088377000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "ec7242044299af70527d918fb7950a8887a933aa",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -708,6 +699,15 @@
 		"$type": "SpotifyLikeActivity"
 	},
 	{
+		"name": "ci/public-company-check",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/region-aware-employment-rag",
+		"repository": "region-aware-employment-rag",
+		"platform": "GitHub",
+		"timestamp": 1797248544000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
 		"sha": "86e4d3cf28aa27530129d6716e31f70f9062b82a",
 		"username": "eccs0103",
 		"url": "https://github.com/constantum-group/.github",
@@ -749,8 +749,26 @@
 		"url": "https://github.com/constantum-group/region-aware-employment-rag",
 		"repository": "region-aware-employment-rag",
 		"platform": "GitHub",
+		"timestamp": 1797254577000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
+		"name": "docs/rewritten-hashes",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/region-aware-employment-rag",
+		"repository": "region-aware-employment-rag",
+		"platform": "GitHub",
 		"timestamp": 1797255392000,
 		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"name": "ci/public-check",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/checked-invoice-extraction",
+		"repository": "checked-invoice-extraction",
+		"platform": "GitHub",
+		"timestamp": 1797270781000,
+		"$type": "GitHubCreateBranchActivity"
 	},
 	{
 		"sha": "8827061ff6ac38258529b2eb30637bfa92f95d3f",
@@ -771,12 +789,48 @@
 		"$type": "GitHubDeleteBranchActivity"
 	},
 	{
+		"name": "inv-1-4-cards",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/checked-invoice-extraction",
+		"repository": "checked-invoice-extraction",
+		"platform": "GitHub",
+		"timestamp": 1797276319000,
+		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"sha": "3d331088228f8591699ec608f9565c7cc2454fdf",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/checked-invoice-extraction",
+		"repository": "checked-invoice-extraction",
+		"platform": "GitHub",
+		"timestamp": 1797276902000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"name": "chore/company-standard",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/.github",
+		"repository": ".github",
+		"platform": "GitHub",
+		"timestamp": 1797279315000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
 		"name": "chore/company-standard",
 		"username": "eccs0103",
 		"url": "https://github.com/constantum-group/region-aware-employment-rag",
 		"repository": "region-aware-employment-rag",
 		"platform": "GitHub",
 		"timestamp": 1797279717000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
+		"name": "chore/company-standard",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/checked-invoice-extraction",
+		"repository": "checked-invoice-extraction",
+		"platform": "GitHub",
+		"timestamp": 1797279862000,
 		"$type": "GitHubCreateBranchActivity"
 	},
 	{
@@ -796,5 +850,63 @@
 		"platform": "GitHub",
 		"timestamp": 1797280021000,
 		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"name": "refactor/ready-tools",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/region-aware-employment-rag",
+		"repository": "region-aware-employment-rag",
+		"platform": "GitHub",
+		"timestamp": 1797284571000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
+		"sha": "af6572675f3d2ddf38dea749192696dcd414e582",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/region-aware-employment-rag",
+		"repository": "region-aware-employment-rag",
+		"platform": "GitHub",
+		"timestamp": 1797284755000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "9eb9b9db908b50bb8360abff7e3b3b439eebe6b6",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/.github",
+		"repository": ".github",
+		"platform": "GitHub",
+		"timestamp": 1797285260000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"name": "chore/company-standard",
+		"username": "eccs0103",
+		"url": "https://github.com/constantum-group/.github",
+		"repository": ".github",
+		"platform": "GitHub",
+		"timestamp": 1797285262000,
+		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"title": "0.9.0",
+		"tag_name": "0.9.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1797360224000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "0.8.0",
+		"tag_name": "0.8.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/vscode-quartz",
+		"repository": "vscode-quartz",
+		"platform": "GitHub",
+		"timestamp": 1797360658000,
+		"$type": "GitHubReleaseActivity"
 	}
 ]
