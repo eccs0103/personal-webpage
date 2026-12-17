@@ -1,23 +1,5 @@
 [
 	{
-		"package": "adaptive-extender",
-		"version": "1.3.1",
-		"description": "Adaptive library for JS/TS development environments",
-		"url": "https://www.npmjs.com/package/adaptive-extender/v/1.3.1",
-		"platform": "npm",
-		"timestamp": 1795090489682,
-		"$type": "NpmPublishActivity"
-	},
-	{
-		"sha": "7bec75c18dd8c607a34dffd922afb4c0a8cbd874",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795091270000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "5e8b0b573a4a46f9f463253b890c98cb4e0754c8",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/elements",
