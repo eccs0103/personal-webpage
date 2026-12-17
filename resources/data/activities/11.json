@@ -1,15 +1,5 @@
 [
 	{
-		"file_name": "44.jpg",
-		"media_type": "photo",
-		"content": "Proof, that CS is evil",
-		"channel_id": -1003471238866,
-		"message_id": 44,
-		"platform": "Telegram",
-		"timestamp": 1795359846000,
-		"$type": "TelegramMediaPostActivity"
-	},
-	{
 		"sha": "d938077890337ef83c0351221e8938781a1163d8",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
@@ -745,5 +735,14 @@
 		"platform": "GitHub",
 		"timestamp": 1797425389000,
 		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"sha": "4d05d84b1ee14da2c25bbe7c3998acfcf688590e",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1797516698000,
+		"$type": "GitHubPushActivity"
 	}
 ]

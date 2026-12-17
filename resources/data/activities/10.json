@@ -440,15 +440,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "da97180caa484c2111f0e87a6147b36bbdfa71ff",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794862735000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "0aad8d53bb5c8b6f64a417ee55ffc2dfa48b4813",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/elements",
@@ -927,5 +918,15 @@
 		"platform": "GitHub",
 		"timestamp": 1795253998000,
 		"$type": "GitHubCreateBranchActivity"
+	},
+	{
+		"file_name": "44.jpg",
+		"media_type": "photo",
+		"content": "Proof, that CS is evil",
+		"channel_id": -1003471238866,
+		"message_id": 44,
+		"platform": "Telegram",
+		"timestamp": 1795359846000,
+		"$type": "TelegramMediaPostActivity"
 	}
 ]
