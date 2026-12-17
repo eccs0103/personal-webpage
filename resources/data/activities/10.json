@@ -440,24 +440,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "0aad8d53bb5c8b6f64a417ee55ffc2dfa48b4813",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794862744000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "fb767ec26573ac47cb70217fdd75e61f7c770b6b",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794863168000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "890862c3bda08c65a53269c34a887dd2ad0794cd",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/personal-webpage",
@@ -928,5 +910,23 @@
 		"platform": "Telegram",
 		"timestamp": 1795359846000,
 		"$type": "TelegramMediaPostActivity"
+	},
+	{
+		"sha": "d938077890337ef83c0351221e8938781a1163d8",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795363461000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "18037963fee298cd8eeecda0f8781a2dff4483fd",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795363467000,
+		"$type": "GitHubPushActivity"
 	}
 ]
