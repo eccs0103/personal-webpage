@@ -539,15 +539,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "f8034d1c12c60d27cca8169094a689ac2d13093c",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cli-navigator",
-		"repository": "cli-navigator",
-		"platform": "GitHub",
-		"timestamp": 1794958558000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "a42cc376e336f58022ef5d13dd9fe3d3768814e8",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/claude-cli-status-line",
@@ -927,6 +918,15 @@
 		"repository": "visualizer",
 		"platform": "GitHub",
 		"timestamp": 1795363477000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "2a77f2ec6ed273eada3b2fe12360a8a5e722bea6",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795363500000,
 		"$type": "GitHubPushActivity"
 	}
 ]
