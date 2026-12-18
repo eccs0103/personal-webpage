@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "3ba437ae499ab97d23311e67e59d2dd129d4522e",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795363472000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "c39c37a74f6b4eb1498dea6236dff710d0c14d59",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795363477000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "2a77f2ec6ed273eada3b2fe12360a8a5e722bea6",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
