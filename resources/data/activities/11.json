@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "fc26fb0a986d46a046ba7dea3056a59951831e7e",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795920034000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"title": "3.10.0",
 		"tag_name": "3.10.0",
 		"is_prerelease": false,
