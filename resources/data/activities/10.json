@@ -503,15 +503,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "502fa44ae11e710f1d9705594aee807875223499",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794958933000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "f63e8aa7ceedb09f507a09be62656f97f9d3ca03",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -933,5 +924,16 @@
 		"platform": "GitHub",
 		"timestamp": 1795822014000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "3.1.0",
+		"tag_name": "3.1.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795822056000,
+		"$type": "GitHubReleaseActivity"
 	}
 ]
