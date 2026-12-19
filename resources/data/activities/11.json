@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "a421eb095f7412ef98107f1c5a2d7b0ed6c30fc7",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795363505000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "90e2658676f1f8401e3bf3481a145f9ed502a8a7",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
@@ -737,6 +728,15 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
+		"sha": "c34b977de1cd91b6afd9ce048a8c8e971bdd988d",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1797516693000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "4d05d84b1ee14da2c25bbe7c3998acfcf688590e",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -753,5 +753,17 @@
 		"platform": "GitHub",
 		"timestamp": 1797516702000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/49a5c94aff868106f99a92e3b33e26051b97d4c8.jpg",
+		"title": "Reporting for duty!",
+		"description": "Suit up",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1797633708000,
+		"$type": "SteamAchievementActivity"
 	}
 ]

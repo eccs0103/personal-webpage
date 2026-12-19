@@ -440,15 +440,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "890862c3bda08c65a53269c34a887dd2ad0794cd",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1794863224000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "c01c9eb1313e4bcd981ac3c6db60be6a98208079",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
@@ -927,6 +918,15 @@
 		"repository": "visualizer",
 		"platform": "GitHub",
 		"timestamp": 1795363500000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "a421eb095f7412ef98107f1c5a2d7b0ed6c30fc7",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795363505000,
 		"$type": "GitHubPushActivity"
 	}
 ]
