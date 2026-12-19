@@ -467,15 +467,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "0becba578cd75c6fde6d1e34bb47db0759774b28",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794955593000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "16355383e7d4e551f70174e10fe5066e00a9160e",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/elements",
@@ -503,48 +494,12 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "b8b91f6c61a7c7dd7a543ba0758d444304ad9a14",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794956189000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "a42cc376e336f58022ef5d13dd9fe3d3768814e8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/claude-cli-status-line",
-		"repository": "claude-cli-status-line",
-		"platform": "GitHub",
-		"timestamp": 1794958793000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "502fa44ae11e710f1d9705594aee807875223499",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1794958823000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "3d3d4668a05a813ba7fc4815be25161c7cfd0013",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/cheatsheet",
 		"repository": "cheatsheet",
 		"platform": "GitHub",
 		"timestamp": 1794958848000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "562f204a3e2673e647d896dc1275dcd218147a3a",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1794958892000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -618,17 +573,6 @@
 		"platform": "GitHub",
 		"timestamp": 1795042459000,
 		"$type": "GitHubPushActivity"
-	},
-	{
-		"title": "3.0.0",
-		"tag_name": "3.0.0",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795042496000,
-		"$type": "GitHubReleaseActivity"
 	},
 	{
 		"name": "remaster",
@@ -928,5 +872,66 @@
 		"platform": "GitHub",
 		"timestamp": 1795364877000,
 		"$type": "GitHubDeleteBranchActivity"
+	},
+	{
+		"sha": "533ec1d6eec28be67e9445909e8337fbe4d62d26",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1795365544000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "3.9.0",
+		"tag_name": "3.9.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795365668000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "La La La",
+		"artists": [
+			"Naughty Boy",
+			"Sam Smith"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b2739213b0453a98f037f2230f3e",
+		"url": "https://open.spotify.com/track/52gvlDnre9craz9dKGObp8",
+		"platform": "Spotify",
+		"timestamp": 1795529584000,
+		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"title": "Клянусь",
+		"artists": [
+			"Darrem"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b2731aaf6a3b4338036ba2253e8a",
+		"url": "https://open.spotify.com/track/5FTzNOYUVY0fKvcNdU4ue0",
+		"platform": "Spotify",
+		"timestamp": 1795598879000,
+		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"sha": "3a45c1b089b8f626aca665c53c3a77128e0d7e8f",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795822009000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "1cdbb28e234d9e9dc39597c4f933ebe39999de56",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795822014000,
+		"$type": "GitHubPushActivity"
 	}
 ]
