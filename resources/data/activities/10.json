@@ -665,23 +665,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "10a5bf767b7d354db3c159406c5924c67912c5be",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795116248000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"username": "eccs0103",
-		"url": "https://github.com/Graphify-Labs/graphify",
-		"repository": "graphify",
-		"platform": "GitHub",
-		"timestamp": 1795174607000,
-		"$type": "GitHubWatchActivity"
-	},
-	{
 		"name": "main",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/claude-plugins",
@@ -941,5 +924,27 @@
 		"platform": "GitHub",
 		"timestamp": 1795988556000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "3.10.1",
+		"tag_name": "3.10.1",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1795996195000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "3.1.1",
+		"tag_name": "3.1.1",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795996215000,
+		"$type": "GitHubReleaseActivity"
 	}
 ]

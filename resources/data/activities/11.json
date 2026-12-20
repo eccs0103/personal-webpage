@@ -1,27 +1,5 @@
 [
 	{
-		"title": "3.10.1",
-		"tag_name": "3.10.1",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795996195000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"title": "3.1.1",
-		"tag_name": "3.1.1",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795996215000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
 		"sha": "cabdae80017c3b90659a7688fb02aca06a4cff4a",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -621,6 +599,42 @@
 		"webpage": "https://store.steampowered.com/app/1592280",
 		"platform": "Steam",
 		"timestamp": 1797730118000,
+		"$type": "SteamAchievementActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/e2080b8f78ea98a4fb1b92b7bf7c33d3763aa5e9.jpg",
+		"title": "Mozzarella Miracle!",
+		"description": "Get very lucky by finding a full box of pizza",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1797786706000,
+		"$type": "SteamAchievementActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/7d063f83f8c71063b3b4373503367cd022057450.jpg",
+		"title": "Marathon Runner",
+		"description": "Take 15,000 steps in a single Campaign save",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1797787067000,
+		"$type": "SteamAchievementActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/9d38b4550d07d878b405c921d7528d0025c520a3.jpg",
+		"title": "Pub Brawl",
+		"description": "Start an argument at The Broken Seal  ",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1797789980000,
 		"$type": "SteamAchievementActivity"
 	}
 ]
