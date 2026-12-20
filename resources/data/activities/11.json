@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "7e8afdeae8d29dbb35653ee4fbe39c63ff04b4b9",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795988556000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"title": "3.10.1",
 		"tag_name": "3.10.1",
 		"is_prerelease": false,

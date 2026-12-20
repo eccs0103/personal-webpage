@@ -593,15 +593,6 @@
 		"$type": "NpmPublishActivity"
 	},
 	{
-		"sha": "5e8b0b573a4a46f9f463253b890c98cb4e0754c8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795091396000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "879214a9aaccb9ac87ffa1b8489d83a396deb25c",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/cli-navigator",
@@ -940,6 +931,15 @@
 		"repository": "elements",
 		"platform": "GitHub",
 		"timestamp": 1795988551000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "7e8afdeae8d29dbb35653ee4fbe39c63ff04b4b9",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1795988556000,
 		"$type": "GitHubPushActivity"
 	}
 ]
