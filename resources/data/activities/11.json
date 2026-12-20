@@ -636,5 +636,41 @@
 		"platform": "Steam",
 		"timestamp": 1797789980000,
 		"$type": "SteamAchievementActivity"
+	},
+	{
+		"title": "ETHEREAL",
+		"artists": [
+			"OXVGEN"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b27312f20ae35209543e9e33930d",
+		"url": "https://open.spotify.com/track/4j8ZXnyvaAmku33t4Qn5PT",
+		"platform": "Spotify",
+		"timestamp": 1797798956000,
+		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"title": "На дне",
+		"artists": [
+			"MiyaGi",
+			"Endspiel"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b273dc382188323a56589265065c",
+		"url": "https://open.spotify.com/track/1j9vCJuG3MeZhGCVEpCGAL",
+		"platform": "Spotify",
+		"timestamp": 1797798963000,
+		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"title": "Нутро",
+		"artists": [
+			"MiyaGi",
+			"Ollane",
+			"TumaniYO"
+		],
+		"cover": "https://i.scdn.co/image/ab67616d0000b273dc382188323a56589265065c",
+		"url": "https://open.spotify.com/track/5pSPkHhujCyL8NAknb7WQn",
+		"platform": "Spotify",
+		"timestamp": 1797798969000,
+		"$type": "SpotifyLikeActivity"
 	}
 ]
