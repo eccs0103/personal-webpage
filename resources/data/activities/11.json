@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "88ae97d14148f88aefaa8c3bf8704cb74761ae67",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796047423000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "58f2f98ec252359e1021ed9ccc9fdac5411bc196",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796047433000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "1101c112be43c8f4351650172c2c5f49a40428d5",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
