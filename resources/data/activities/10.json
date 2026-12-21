@@ -566,15 +566,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "dd7479f24f7dddeb2a5a20086cd0f37359157ff2",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/shortcuts",
-		"repository": "shortcuts",
-		"platform": "GitHub",
-		"timestamp": 1795088296000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "ec7242044299af70527d918fb7950a8887a933aa",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -946,5 +937,14 @@
 		"platform": "GitHub",
 		"timestamp": 1795996215000,
 		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"sha": "cabdae80017c3b90659a7688fb02aca06a4cff4a",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/vscode-quartz",
+		"repository": "vscode-quartz",
+		"platform": "GitHub",
+		"timestamp": 1796047418000,
+		"$type": "GitHubPushActivity"
 	}
 ]

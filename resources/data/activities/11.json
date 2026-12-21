@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "cabdae80017c3b90659a7688fb02aca06a4cff4a",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796047418000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "88ae97d14148f88aefaa8c3bf8704cb74761ae67",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -545,6 +536,15 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
+		"sha": "d54f5e8705290821324dffdb6bf30b1fe59fcb20",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1797624859000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "9dcf9d7184dc385f51f0f4297d7293983f147519",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -564,6 +564,24 @@
 		"platform": "Steam",
 		"timestamp": 1797633708000,
 		"$type": "SteamAchievementActivity"
+	},
+	{
+		"sha": "b4ec08bc105cbe9e2abe0726fdcedcdfbe37ebdf",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1797713669000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "8dbc10f8283fa224d863ea1fef1b263579bc5d88",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1797717871000,
+		"$type": "GitHubPushActivity"
 	},
 	{
 		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/c81f6b820f151c0d2402028696f3037283a1a3af.jpg",
