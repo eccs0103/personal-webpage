@@ -663,5 +663,17 @@
 		"platform": "Spotify",
 		"timestamp": 1797798969000,
 		"$type": "SpotifyLikeActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/7a28f904823edc8a8a378f32efa916df1fbca925.jpg",
+		"title": "Humanity's Second Chance",
+		"description": "Reach the streets",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1797967062000,
+		"$type": "SteamAchievementActivity"
 	}
 ]
