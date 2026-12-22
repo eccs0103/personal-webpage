@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "1101c112be43c8f4351650172c2c5f49a40428d5",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796047437000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "9e6fdffbcaf3d878a71d9a24685225289560f3ac",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
