@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "585ccd4841b2557a80977f1ccd9ac4c018adec8c",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157484000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "e5324ae8d3f2de5013ed9542917297eb4c933c4e",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
