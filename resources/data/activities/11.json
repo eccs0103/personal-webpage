@@ -621,5 +621,23 @@
 		"platform": "Steam",
 		"timestamp": 1797967062000,
 		"$type": "SteamAchievementActivity"
+	},
+	{
+		"name": "example-application",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/applications",
+		"repository": "applications",
+		"platform": "GitHub",
+		"timestamp": 1798206620000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
+		"sha": "e61dbe600ca7f105fbe03f5459551ca53a108fba",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/applications",
+		"repository": "applications",
+		"platform": "GitHub",
+		"timestamp": 1798214297000,
+		"$type": "GitHubPushActivity"
 	}
 ]
