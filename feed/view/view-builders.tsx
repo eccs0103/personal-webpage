@@ -54,6 +54,22 @@ export function ExternalLink({ url, text, disabled = false, translate = "yes", c
 	);
 }
 
+export interface CounterProps {
+	icon: string;
+	url: Readonly<URI>;
+	title: string;
+	count: number;
+}
+
+export function Counter({ icon, url, title, count }: CounterProps): ReactElement {
+	return (
+		<ExternalLink url={url} title={title} translate="no" className="count-badge flex alt-center font-smaller-3">
+			<span className={`icon in-line ${icon}`} translate="no" />
+			{String(count)}
+		</ExternalLink>
+	);
+}
+
 interface IconStyle extends CSSProperties {
 	"--url": string;
 }

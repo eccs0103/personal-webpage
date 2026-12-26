@@ -4,10 +4,10 @@ import "adaptive-extender/web";
 import { URI, Version } from "adaptive-extender/web";
 import { Fragment, isValidElement, type ReactElement, type ReactNode } from "react";
 import { type ActivityRenderStrategy } from "../services/activity-registry.js";
-import { GitHubActivity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPublicActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity, NpmActivity, NpmPublishActivity, SoundCloudActivity, SoundCloudLikeActivity, SoundCloudUploadActivity, SpotifyActivity, SpotifyLikeActivity, StackOverflowActivity, StackOverflowAnswerActivity, StackOverflowQuestionActivity, SteamAchievementActivity, SteamActivity, SteamScreenshotActivity, TelegramActivity, TelegramMediaPostActivity, TelegramTextPostActivity } from "../models/activity.js";
+import { GitHubActivity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPublicActivity, GitHubPullRequestActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity, NpmActivity, NpmPublishActivity, SoundCloudActivity, SoundCloudLikeActivity, SoundCloudUploadActivity, SpotifyActivity, SpotifyLikeActivity, StackOverflowActivity, StackOverflowAnswerActivity, StackOverflowQuestionActivity, SteamAchievementActivity, SteamActivity, SteamScreenshotActivity, TelegramActivity, TelegramMediaPostActivity, TelegramTextPostActivity } from "../models/activity.js";
 import { TextExpert } from "../services/text-expert.js";
 import { GitHubSummaryExpert, type LinkerFunction, type PrinterFunction } from "../services/github-summary-expert.js";
-import { Carousel, Description, ExternalIcon, ExternalLink, LazyImage, type LinkCreationOptions, Showcase, type ShowcaseItem, Textbox } from "./view-builders.js";
+import { Carousel, Counter, Description, ExternalIcon, ExternalLink, LazyImage, type LinkCreationOptions, Showcase, type ShowcaseItem, Textbox } from "./view-builders.js";
 
 //#region GitHub render strategy
 export class GitHubRenderStrategy implements ActivityRenderStrategy<GitHubActivity> {
@@ -16,12 +16,7 @@ export class GitHubRenderStrategy implements ActivityRenderStrategy<GitHubActivi
 		const [{ url, sha }] = pushes;
 		const count = new Set(pushes.map(push => push.sha)).size;
 		const path = count > 1 ? "commits" : "commit";
-		return (
-			<ExternalLink url={new URI(`${url}/${path}/${sha}`)} title={`${count} commit${TextExpert.getPluralSuffix(count)}`} translate="no" className="commit-badge flex alt-center font-smaller-3">
-				<span className="icon in-line commit" translate="no" />
-				{String(count)}
-			</ExternalLink>
-		);
+		return <Counter icon="commit" url={new URI(`${url}/${path}/${sha}`)} title={`${count} commit${TextExpert.getPluralSuffix(count)}`} count={count} />;
 	}
 
 	#renderBadge(url: URI, name: string, disabled: boolean): ReactElement {
@@ -30,99 +25,89 @@ export class GitHubRenderStrategy implements ActivityRenderStrategy<GitHubActivi
 		return <ExternalLink key={name} url={new URI(`${url}/releases/tag/${name}`)} text={name} disabled={disabled} translate="no" className={classes} />;
 	}
 
-	#renderCreateBranch(activity: GitHubCreateBranchActivity): ReactElement {
-		const { name, url } = activity;
-		return <>{"Started working on a new feature \""}<ExternalLink url={new URI(`${url}/tree/${name}`)} text={name} translate="no" />{"\""}</>;
+	#renderBranches(entries: readonly GitHubActivity[]): ReactElement | null {
+		const labels: Map<string, string> = new Map();
+		for (const activity of entries) {
+			if (activity instanceof GitHubCreateBranchActivity) labels.set(activity.name, labels.get(activity.name) ?? `Started working on "${activity.name}"`);
+			else if (activity instanceof GitHubDeleteBranchActivity) labels.set(activity.name, labels.get(activity.name) ?? `Finished working on "${activity.name}"`);
+		}
+		if (labels.size < 1) return null;
+		const [{ url }] = entries;
+		return <Counter icon="branch" url={new URI(`${url}/branches`)} title={Array.from(labels.values()).join("\n")} count={labels.size} />;
 	}
 
-	#renderCreateRepository(activity: GitHubCreateRepositoryActivity): ReactElement {
-		void activity;
-		return <>{"Initiated this new repository"}</>;
+	#renderRequests(entries: readonly GitHubActivity[]): ReactElement | null {
+		const requests = entries.filter(activity => activity instanceof GitHubPullRequestActivity);
+		if (requests.length < 1) return null;
+		const labels: Map<number, string> = new Map();
+		for (const activity of requests) {
+			const { number, title } = activity;
+			if (activity instanceof GitHubPullRequestOpenActivity) labels.set(number, labels.get(number) ?? `Opened pull request ${title}`);
+			else if (activity instanceof GitHubPullRequestMergeActivity) labels.set(number, labels.get(number) ?? `Merged pull request ${title}`);
+			else if (activity instanceof GitHubPullRequestCloseActivity) labels.set(number, labels.get(number) ?? `Closed pull request ${title} without merging`);
+		}
+		const [{ url, urlRequest }] = requests;
+		const target = labels.size > 1 ? new URI(`${url}/pulls?q=is:pr`) : urlRequest;
+		return <Counter icon="request" url={target} title={Array.from(labels.values()).join("\n")} count={labels.size} />;
 	}
 
-	#renderDeleteBranch(activity: GitHubDeleteBranchActivity): ReactElement {
-		const { name, url } = activity;
-		return <>{"Finished working on the \""}<ExternalLink url={new URI(`${url}/tree/${name}`)} text={name} disabled translate="no" />{"\" feature"}</>;
+	#renderIssues(entries: readonly GitHubActivity[]): ReactElement | null {
+		const issues = entries.filter(activity => activity instanceof GitHubIssueActivity);
+		if (issues.length < 1) return null;
+		const labels: Map<number, string> = new Map();
+		for (const activity of issues) {
+			const { number, title } = activity;
+			if (activity instanceof GitHubIssueOpenActivity) labels.set(number, labels.get(number) ?? `Flagged a new issue ${title}`);
+			else if (activity instanceof GitHubIssueCloseActivity) labels.set(number, labels.get(number) ?? `Resolved issue ${title}`);
+		}
+		const [{ url, urlIssue }] = issues;
+		const target = labels.size > 1 ? new URI(`${url}/issues?q=is:issue`) : urlIssue;
+		return <Counter icon="issue" url={target} title={Array.from(labels.values()).join("\n")} count={labels.size} />;
 	}
 
-	#renderFork(activity: GitHubForkActivity): ReactElement {
-		const { urlFork, forkName } = activity;
-		return <>{"Forked into "}<ExternalLink url={urlFork} text={forkName} translate="no" /></>;
-	}
-
-	#renderIssueOpen(activity: GitHubIssueOpenActivity): ReactElement {
-		const { title, urlIssue } = activity;
-		return <>{"Flagged a new issue "}<ExternalLink url={urlIssue} text={title} /></>;
-	}
-
-	#renderIssueClose(activity: GitHubIssueCloseActivity): ReactElement {
-		const { title, urlIssue } = activity;
-		return <>{"Resolved issue "}<ExternalLink url={urlIssue} text={title} /></>;
-	}
-
-	#renderPublic(activity: GitHubPublicActivity): ReactElement {
-		void activity;
-		return <>{"Made this repository public"}</>;
-	}
-
-	#renderPullRequestOpen(activity: GitHubPullRequestOpenActivity): ReactElement {
-		const { title, urlRequest } = activity;
-		return <>{"Opened pull request "}<ExternalLink url={urlRequest} text={title} /></>;
-	}
-
-	#renderPullRequestMerge(activity: GitHubPullRequestMergeActivity): ReactElement {
-		const { title, urlRequest } = activity;
-		return <>{"Merged pull request "}<ExternalLink url={urlRequest} text={title} /></>;
-	}
-
-	#renderPullRequestClose(activity: GitHubPullRequestCloseActivity): ReactElement {
-		const { title, urlRequest } = activity;
-		return <>{"Closed pull request "}<ExternalLink url={urlRequest} text={title} />{" without merging"}</>;
-	}
-
-	#renderLine(activity: GitHubActivity): ReactElement | null {
-		if (activity instanceof GitHubCreateBranchActivity) return this.#renderCreateBranch(activity);
-		if (activity instanceof GitHubCreateRepositoryActivity) return this.#renderCreateRepository(activity);
-		if (activity instanceof GitHubDeleteBranchActivity) return this.#renderDeleteBranch(activity);
-		if (activity instanceof GitHubForkActivity) return this.#renderFork(activity);
-		if (activity instanceof GitHubIssueOpenActivity) return this.#renderIssueOpen(activity);
-		if (activity instanceof GitHubIssueCloseActivity) return this.#renderIssueClose(activity);
-		if (activity instanceof GitHubPublicActivity) return this.#renderPublic(activity);
-		if (activity instanceof GitHubPullRequestOpenActivity) return this.#renderPullRequestOpen(activity);
-		if (activity instanceof GitHubPullRequestMergeActivity) return this.#renderPullRequestMerge(activity);
-		if (activity instanceof GitHubPullRequestCloseActivity) return this.#renderPullRequestClose(activity);
-		return null;
+	#renderForks(entries: readonly GitHubActivity[]): ReactElement | null {
+		const forks = entries.filter(activity => activity instanceof GitHubForkActivity);
+		if (forks.length < 1) return null;
+		const [{ url, urlFork }] = forks;
+		const target = forks.length > 1 ? new URI(`${url}/forks`) : urlFork;
+		return <Counter icon="fork" url={target} title={forks.map(fork => `Forked into ${fork.forkName}`).join("\n")} count={forks.length} />;
 	}
 
 	#renderRepository(repository: string, entries: readonly GitHubActivity[]): ReactElement {
 		const [{ url }] = entries;
 		const pushes: GitHubPushActivity[] = [];
 		const badges: Map<string, ReactElement> = new Map();
-		const lines: ReactElement[] = [];
 		let watched = false;
+		let published = false;
+		let created = false;
 
 		// The buffer runs newest first; badges read oldest to newest, like npm versions.
 		for (const activity of entries.toReversed()) {
 			if (activity instanceof GitHubPushActivity) pushes.unshift(activity);
 			else if (activity instanceof GitHubWatchActivity) watched = true;
+			else if (activity instanceof GitHubPublicActivity) published = true;
+			else if (activity instanceof GitHubCreateRepositoryActivity) created = true;
 			else if (activity instanceof GitHubReleaseActivity) badges.set(activity.tagName, this.#renderBadge(url, activity.tagName, false));
 			else if (activity instanceof GitHubCreateTagActivity) badges.set(activity.name, this.#renderBadge(url, activity.name, false));
 			else if (activity instanceof GitHubDeleteTagActivity) badges.set(activity.name, this.#renderBadge(url, activity.name, true));
-		}
-		for (const activity of entries) {
-			const line = this.#renderLine(activity);
-			if (line !== null) lines.push(<span key={lines.length} className="repository-line font-smaller-1" translate="yes">{line}</span>);
 		}
 
 		return (
 			<li key={repository} className="contents" translate="yes">
 				<span className="repository-cell flex alt-center with-gap small-gap" translate="no">
 					{watched && <span className="icon in-line star" title="Bookmarked" translate="no" />}
+					{created && <span className="icon in-line created" title="Initiated this new repository" translate="no" />}
+					{published && <span className="icon in-line public" title="Made this repository public" translate="no" />}
 					<ExternalLink url={url} text={repository} translate="no" className="repository-name" />
 				</span>
 				<span className="commit-cell" translate="no">{this.#renderCommits(pushes)}</span>
-				<span className="badge-cell flex wrap with-gap small-gap" translate="no">{Array.from(badges.values())}</span>
-				{lines}
+				<span className="badge-cell flex wrap alt-center with-gap small-gap" translate="no">
+					{this.#renderBranches(entries)}
+					{this.#renderRequests(entries)}
+					{this.#renderIssues(entries)}
+					{this.#renderForks(entries)}
+					{Array.from(badges.values())}
+				</span>
 			</li>
 		);
 	}

@@ -148,10 +148,6 @@ body {
 						grid-template-columns: max-content max-content 1fr;
 						gap: var(--size-small-gap) var(--size-gap);
 						align-items: center;
-
-						& span.repository-line {
-							grid-column: 1 / -1;
-						}
 					}
 
 					& div.title-row {
@@ -171,10 +167,38 @@ body {
 						--url: url(../../assets/icons/code-commit.svg);
 					}
 
-					& a.commit-badge {
+					& span.icon.branch {
+						--url: url(../../assets/icons/code-branch.svg);
+					}
+
+					& span.icon.request {
+						--url: url(../../assets/icons/code-pull-request.svg);
+					}
+
+					& span.icon.issue {
+						--url: url(../../assets/icons/circle-dot.svg);
+					}
+
+					& span.icon.fork {
+						--url: url(../../assets/icons/code-fork.svg);
+					}
+
+					& span.icon.created {
+						--url: url(../../assets/icons/folder-plus.svg);
+					}
+
+					& span.icon.public {
+						--url: url(../../assets/icons/lock-open.svg);
+					}
+
+					& a.count-badge {
 						width: fit-content;
 						gap: var(--size-small-gap);
 						font-family: "Cascadia Code", monospace;
+					}
+
+					& span.badge-cell > a.count-badge {
+						margin-inline-end: var(--size-small-gap);
 					}
 
 					& a.version-badge {
