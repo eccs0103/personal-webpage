@@ -4,8 +4,8 @@ import "adaptive-extender/node";
 import { URI } from "adaptive-extender/node";
 import { ActivitySource } from "./activity-source.js";
 import { ActivityWalker } from "./activity-walker.js";
-import { GitHubCreateEventPayload, GitHubDeleteEventPayload, GitHubEvent, GitHubForkEventPayload, GitHubIssuesEventPayload, GitHubPullRequestEventPayload, GitHubPushEventPayload, GitHubReleaseEventPayload, GitHubWatchEventPayload } from "../models/github-event.js";
-import { Activity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity } from "../models/activity.js";
+import { GitHubCreateEventPayload, GitHubDeleteEventPayload, GitHubEvent, GitHubForkEventPayload, GitHubIssuesEventPayload, GitHubPublicEventPayload, GitHubPullRequestEventPayload, GitHubPushEventPayload, GitHubReleaseEventPayload, GitHubWatchEventPayload } from "../models/github-event.js";
+import { Activity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPublicActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity } from "../models/activity.js";
 
 const { min } = Math;
 
@@ -107,17 +107,19 @@ class GitHubEventSource extends ActivitySource<GitHubEvent, unknown> {
 			case "closed": yield new GitHubIssueCloseActivity(platform, timestamp, username, url, repository, number, title, urlIssue); break;
 			}
 		}
+		if (payload instanceof GitHubPublicEventPayload) {
+			yield new GitHubPublicActivity(platform, timestamp, username, url, repository);
+		}
 		if (payload instanceof GitHubPullRequestEventPayload) {
 			const { action, pullRequest } = payload;
-			const { number, title, htmlUrl: urlRequest, merged } = pullRequest;
+			const { number } = pullRequest;
+			const title = `#${number}`;
+			const urlRequest = new URI(`${url}/pull/${number}`);
 			switch (action) {
 			case "opened":
 			case "reopened": yield new GitHubPullRequestOpenActivity(platform, timestamp, username, url, repository, number, title, urlRequest); break;
-			case "closed":
-				yield merged
-					? new GitHubPullRequestMergeActivity(platform, timestamp, username, url, repository, number, title, urlRequest)
-					: new GitHubPullRequestCloseActivity(platform, timestamp, username, url, repository, number, title, urlRequest);
-				break;
+			case "merged": yield new GitHubPullRequestMergeActivity(platform, timestamp, username, url, repository, number, title, urlRequest); break;
+			case "closed": yield new GitHubPullRequestCloseActivity(platform, timestamp, username, url, repository, number, title, urlRequest); break;
 			}
 		}
 	}

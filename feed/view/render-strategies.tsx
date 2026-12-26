@@ -4,7 +4,7 @@ import "adaptive-extender/web";
 import { URI, Version } from "adaptive-extender/web";
 import { Fragment, isValidElement, type ReactElement, type ReactNode } from "react";
 import { type ActivityRenderStrategy } from "../services/activity-registry.js";
-import { GitHubActivity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity, NpmActivity, NpmPublishActivity, SoundCloudActivity, SoundCloudLikeActivity, SoundCloudUploadActivity, SpotifyActivity, SpotifyLikeActivity, StackOverflowActivity, StackOverflowAnswerActivity, StackOverflowQuestionActivity, SteamAchievementActivity, SteamActivity, SteamScreenshotActivity, TelegramActivity, TelegramMediaPostActivity, TelegramTextPostActivity } from "../models/activity.js";
+import { GitHubActivity, GitHubCreateBranchActivity, GitHubCreateRepositoryActivity, GitHubCreateTagActivity, GitHubDeleteBranchActivity, GitHubDeleteTagActivity, GitHubForkActivity, GitHubIssueCloseActivity, GitHubIssueOpenActivity, GitHubPublicActivity, GitHubPullRequestCloseActivity, GitHubPullRequestMergeActivity, GitHubPullRequestOpenActivity, GitHubPushActivity, GitHubReleaseActivity, GitHubWatchActivity, NpmActivity, NpmPublishActivity, SoundCloudActivity, SoundCloudLikeActivity, SoundCloudUploadActivity, SpotifyActivity, SpotifyLikeActivity, StackOverflowActivity, StackOverflowAnswerActivity, StackOverflowQuestionActivity, SteamAchievementActivity, SteamActivity, SteamScreenshotActivity, TelegramActivity, TelegramMediaPostActivity, TelegramTextPostActivity } from "../models/activity.js";
 import { TextExpert } from "../services/text-expert.js";
 import { GitHubSummaryExpert, type LinkerFunction, type PrinterFunction } from "../services/github-summary-expert.js";
 import { Carousel, Description, ExternalIcon, ExternalLink, LazyImage, type LinkCreationOptions, Showcase, type ShowcaseItem, Textbox } from "./view-builders.js";
@@ -60,6 +60,11 @@ export class GitHubRenderStrategy implements ActivityRenderStrategy<GitHubActivi
 		return <>{"Resolved issue "}<ExternalLink url={urlIssue} text={title} /></>;
 	}
 
+	#renderPublic(activity: GitHubPublicActivity): ReactElement {
+		void activity;
+		return <>{"Made this repository public"}</>;
+	}
+
 	#renderPullRequestOpen(activity: GitHubPullRequestOpenActivity): ReactElement {
 		const { title, urlRequest } = activity;
 		return <>{"Opened pull request "}<ExternalLink url={urlRequest} text={title} /></>;
@@ -82,6 +87,7 @@ export class GitHubRenderStrategy implements ActivityRenderStrategy<GitHubActivi
 		if (activity instanceof GitHubForkActivity) return this.#renderFork(activity);
 		if (activity instanceof GitHubIssueOpenActivity) return this.#renderIssueOpen(activity);
 		if (activity instanceof GitHubIssueCloseActivity) return this.#renderIssueClose(activity);
+		if (activity instanceof GitHubPublicActivity) return this.#renderPublic(activity);
 		if (activity instanceof GitHubPullRequestOpenActivity) return this.#renderPullRequestOpen(activity);
 		if (activity instanceof GitHubPullRequestMergeActivity) return this.#renderPullRequestMerge(activity);
 		if (activity instanceof GitHubPullRequestCloseActivity) return this.#renderPullRequestClose(activity);

@@ -27,6 +27,7 @@ export interface ActivityScheme {
 @Descendant(Deferred(_ => GitHubPullRequestOpenActivity))
 @Descendant(Deferred(_ => GitHubPullRequestMergeActivity))
 @Descendant(Deferred(_ => GitHubPullRequestCloseActivity))
+@Descendant(Deferred(_ => GitHubPublicActivity))
 @Descendant(Deferred(_ => SpotifyLikeActivity))
 @Descendant(Deferred(_ => PinterestImagePinActivity))
 @Descendant(Deferred(_ => PinterestVideoPinActivity))
@@ -73,7 +74,7 @@ export abstract class Activity extends Model {
 //#endregion
 
 //#region GitHub activity
-export interface GitHubActivityDiscriminator extends GitHubPushActivityDiscriminator, GitHubReleaseActivityDiscriminator, GitHubWatchActivityDiscriminator, GitHubCreateActivityDiscriminator, GitHubDeleteActivityDiscriminator, GitHubForkActivityDiscriminator, GitHubIssueActivityDiscriminator, GitHubPullRequestActivityDiscriminator {
+export interface GitHubActivityDiscriminator extends GitHubPushActivityDiscriminator, GitHubReleaseActivityDiscriminator, GitHubWatchActivityDiscriminator, GitHubCreateActivityDiscriminator, GitHubDeleteActivityDiscriminator, GitHubForkActivityDiscriminator, GitHubIssueActivityDiscriminator, GitHubPullRequestActivityDiscriminator, GitHubPublicActivityDiscriminator {
 }
 
 export interface GitHubActivityScheme extends ActivityScheme {
@@ -97,6 +98,7 @@ export interface GitHubActivityScheme extends ActivityScheme {
 @Descendant(Deferred(_ => GitHubPullRequestOpenActivity))
 @Descendant(Deferred(_ => GitHubPullRequestMergeActivity))
 @Descendant(Deferred(_ => GitHubPullRequestCloseActivity))
+@Descendant(Deferred(_ => GitHubPublicActivity))
 export abstract class GitHubActivity extends Activity {
 	@Field(String, { name: "username" })
 	username: string;
@@ -197,6 +199,28 @@ export interface GitHubWatchActivityScheme extends GitHubActivityScheme {
 }
 
 export class GitHubWatchActivity extends GitHubActivity {
+	constructor();
+	constructor(platform: string, timestamp: Date, username: string, url: URI, repository: string);
+	constructor(platform?: string, timestamp?: Date, username?: string, url?: URI, repository?: string) {
+		if (platform === undefined || timestamp === undefined || username === undefined || url === undefined || repository === undefined) {
+			super();
+			return;
+		}
+
+		super(platform, timestamp, username, url, repository);
+	}
+}
+//#endregion
+//#region GitHub public activity
+export interface GitHubPublicActivityDiscriminator {
+	"GitHubPublicActivity": GitHubPublicActivity;
+}
+
+export interface GitHubPublicActivityScheme extends GitHubActivityScheme {
+	$type: keyof GitHubPublicActivityDiscriminator;
+}
+
+export class GitHubPublicActivity extends GitHubActivity {
 	constructor();
 	constructor(platform: string, timestamp: Date, username: string, url: URI, repository: string);
 	constructor(platform?: string, timestamp?: Date, username?: string, url?: URI, repository?: string) {

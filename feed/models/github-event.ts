@@ -244,24 +244,12 @@ export class GitHubEventForkee extends Model {
 
 //#region GitHub event pull request
 export interface GitHubEventPullRequestScheme {
-	html_url: string;
 	number: number;
-	title: string;
-	merged: boolean;
 }
 
 export class GitHubEventPullRequest extends Model {
-	@Field(URI, { name: "html_url" })
-	htmlUrl: URI;
-
 	@Field(Number, { name: "number" })
 	number: number;
-
-	@Field(String, { name: "title" })
-	title: string;
-
-	@Field(Boolean, { name: "merged" })
-	merged: boolean;
 }
 //#endregion
 
@@ -321,8 +309,23 @@ export class GitHubPullRequestEventPayload extends Model {
 }
 //#endregion
 
+//#region GitHub public event payload
+export interface GitHubPublicEventPayloadDiscriminator {
+	"PublicEvent": any;
+}
+
+export interface GitHubPublicEventPayloadScheme {
+	$type: keyof GitHubPublicEventPayloadDiscriminator;
+}
+
+export class GitHubPublicEventPayload extends Model {
+	@Field(String, { name: "$type" })
+	type: string;
+}
+//#endregion
+
 //#region GitHub event payload
-export interface GitHubEventPayloadDiscriminator extends GitHubPushEventPayloadDiscriminator, GitHubReleaseEventPayloadDiscriminator, GitHubWatchEventPayloadDiscriminator, GitHubCreateEventPayloadDiscriminator, GitHubDeleteEventPayloadDiscriminator, GitHubIssuesEventPayloadDiscriminator, GitHubForkEventPayloadDiscriminator, GitHubPullRequestEventPayloadDiscriminator {
+export interface GitHubEventPayloadDiscriminator extends GitHubPushEventPayloadDiscriminator, GitHubReleaseEventPayloadDiscriminator, GitHubWatchEventPayloadDiscriminator, GitHubCreateEventPayloadDiscriminator, GitHubDeleteEventPayloadDiscriminator, GitHubIssuesEventPayloadDiscriminator, GitHubForkEventPayloadDiscriminator, GitHubPullRequestEventPayloadDiscriminator, GitHubPublicEventPayloadDiscriminator {
 }
 
 export interface GitHubEventPayloadScheme {
@@ -337,6 +340,7 @@ export interface GitHubEventPayloadScheme {
 @Descendant(Deferred(_ => GitHubIssuesEventPayload), { discriminator: "IssuesEvent" })
 @Descendant(Deferred(_ => GitHubForkEventPayload), { discriminator: "ForkEvent" })
 @Descendant(Deferred(_ => GitHubPullRequestEventPayload), { discriminator: "PullRequestEvent" })
+@Descendant(Deferred(_ => GitHubPublicEventPayload), { discriminator: "PublicEvent" })
 export abstract class GitHubEventPayload extends Model {
 }
 //#endregion
