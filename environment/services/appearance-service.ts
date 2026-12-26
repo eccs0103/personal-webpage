@@ -14,14 +14,7 @@ export class AppearanceService {
 	constructor() {
 		if (AppearanceService.#lock) throw new TypeError("Illegal constructor");
 
-		const key = AppearanceService.#key;
-		try {
-			this.#repository = localStorage.openBufferedCell(key, Appearance, new Appearance());
-		} catch (reason) {
-			if (!(reason instanceof SyntaxError)) throw reason;
-			localStorage.removeItem(key);
-			this.#repository = localStorage.openBufferedCell(key, Appearance, new Appearance());
-		}
+		this.#repository = localStorage.openBufferedCell(AppearanceService.#key, Appearance, new Appearance(), { recover: true });
 	}
 
 	static get instance(): AppearanceService {

@@ -29,8 +29,7 @@ export class GitHubReporter {
 		uri.searchParams.set("q", query);
 		const headers = this.#headers();
 		const response = await fetch(uri.href, { headers });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		const data = await response.json();
+		const data = await response.ensure().json();
 		const result = GitHubIssueSearchResult.import(data, "github_issue_search_result");
 		return result.totalCount > 0;
 	}
@@ -41,7 +40,7 @@ export class GitHubReporter {
 		const headers = this.#headers();
 		const content = JSON.stringify({ title, body });
 		const response = await fetch(uri.href, { method, headers, body: content });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
+		response.ensure();
 	}
 
 	async report(title: string, body: string): Promise<void> {

@@ -37,16 +37,14 @@ class NpmPublishSource extends ActivitySource<NpmRelease, NpmRelease> {
 		uri.searchParams.set("text", `maintainer:${this.#username}`);
 		uri.searchParams.set("size", "250");
 		const response = await fetch(uri.href);
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		const result = NpmSearchResult.import(await response.json(), "npm_search_result");
+		const result = NpmSearchResult.import(await response.ensure().json(), "npm_search_result");
 		return result.objects.map(({ package: item }) => item.name);
 	}
 
 	async #fetchPackument(name: string): Promise<NpmPackument> {
 		const uri = new URI(`https://registry.npmjs.org/${name}`);
 		const response = await fetch(uri.href);
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		return NpmPackument.import(await response.json(), "npm_packument");
+		return NpmPackument.import(await response.ensure().json(), "npm_packument");
 	}
 
 	async *#fetchReleases(name: string): AsyncIterable<NpmRelease> {

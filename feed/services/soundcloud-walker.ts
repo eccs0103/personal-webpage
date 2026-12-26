@@ -31,8 +31,7 @@ class SoundCloudPageSource<TEvent> extends ActivitySource<TEvent, unknown> {
 		};
 		while (next !== null) {
 			const response = await fetch(next.href, { headers });
-			if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-			const page = SoundCloudPage.import(await response.json(), "soundcloud_page");
+			const page = SoundCloudPage.import(await response.ensure().json(), "soundcloud_page");
 			yield* page.collection;
 			next = page.nextHref;
 		}
@@ -143,8 +142,7 @@ export class SoundCloudWalker extends ActivityWalker {
 			["Authorization"]: `${token.tokenType} ${token.accessToken}`
 		};
 		const response = await fetch(uri.href, { headers });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		const user = SoundCloudUser.import(await response.json(), "soundcloud_user");
+		const user = SoundCloudUser.import(await response.ensure().json(), "soundcloud_user");
 		return user.id;
 	}
 

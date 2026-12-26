@@ -31,8 +31,7 @@ class PinterestPinSource extends ActivitySource<PinterestPin, unknown> {
 				["Content-Type"]: "application/json"
 			};
 			const response = await fetch(uri.href, { headers });
-			if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-			const data = PinterestResponse.import(await response.json(), "pinterest_response");
+			const data = PinterestResponse.import(await response.ensure().json(), "pinterest_response");
 			if (data.code !== undefined && data.message !== undefined) throw new Error(`${data.code}: ${data.message}`);
 			bookmark = data.bookmark;
 			yield* data.items;
@@ -97,8 +96,7 @@ export class PinterestWalker extends ActivityWalker {
 			refresh_token: this.#refreshToken
 		});
 		const response = await fetch(uri.href, { method, headers, body });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		return PinterestToken.import(await response.json(), "pinterest_token");
+		return PinterestToken.import(await response.ensure().json(), "pinterest_token");
 	}
 
 	async *#fetchPaginated(token: PinterestToken, endpoint: string, count: number): AsyncIterable<unknown> {
@@ -112,8 +110,7 @@ export class PinterestWalker extends ActivityWalker {
 				["Content-Type"]: "application/json"
 			};
 			const response = await fetch(uri.href, { headers });
-			if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-			const data = PinterestResponse.import(await response.json(), "pinterest_response");
+			const data = PinterestResponse.import(await response.ensure().json(), "pinterest_response");
 			if (data.code !== undefined && data.message !== undefined) throw new Error(`${data.code}: ${data.message}`);
 			bookmark = data.bookmark;
 			yield* data.items;

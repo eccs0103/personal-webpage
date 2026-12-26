@@ -30,8 +30,7 @@ class GitHubEventSource extends ActivitySource<GitHubEvent, unknown> {
 			["User-Agent"]: "Digital garden"
 		};
 		const response = await fetch(uri.href, { headers });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		yield* Array.import(await response.json(), "github_events");
+		yield* Array.import(await response.ensure().json(), "github_events");
 	}
 
 	async *fetch(): AsyncIterable<unknown> {

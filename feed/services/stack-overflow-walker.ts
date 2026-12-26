@@ -45,8 +45,7 @@ class StackOverflowSource<TEvent> extends ActivitySource<TEvent, unknown> {
 			uri.searchParams.set("page", String(page));
 			uri.searchParams.set("filter", "!)P9_qyD6XyHJLYKWY3jS6x.uxt2eB36b0OK2mkKT5P)M88undp-XHpcemjsoNQzGVtVO)*");
 			const response = await fetch(uri.href);
-			if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-			const data = StackExchangeResponse.import(await response.json(), "stack_overflow_response");
+			const data = StackExchangeResponse.import(await response.ensure().json(), "stack_overflow_response");
 			yield* data.items;
 			if (!data.hasMore) break;
 			page++;

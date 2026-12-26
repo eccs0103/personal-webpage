@@ -25,8 +25,7 @@ class SpotifySaveSource extends ActivitySource<SpotifySaveEvent, unknown> {
 			["Authorization"]: `Bearer ${token.accessToken}`
 		};
 		const response = await fetch(uri.href, { headers });
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		const data = await response.json();
+		const data = await response.ensure().json();
 		const collection = SpotifySavesCollection.import(data, "spotify_saves_collection");
 		yield* collection.items;
 	}

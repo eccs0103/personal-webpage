@@ -73,8 +73,7 @@ class SteamUnlockSource extends ActivitySource<SteamUnlock, SteamUnlock> {
 			uri.searchParams.set(key, value);
 		}
 		const response = await fetch(uri.href);
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		return await response.json();
+		return await response.ensure().json();
 	}
 
 	async *#fetchOwnedGames(): AsyncIterable<SteamGame> {
@@ -123,8 +122,7 @@ class SteamUnlockSource extends ActivitySource<SteamUnlock, SteamUnlock> {
 	static async #fetchClientIcon(appId: number): Promise<string | null> {
 		try {
 			const response = await fetch(new URI(`https://api.steamcmd.net/v1/info/${appId}`).href);
-			if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-			const { data } = SteamClientInfoContainer.import(await response.json(), "steam_client_info");
+			const { data } = SteamClientInfoContainer.import(await response.ensure().json(), "steam_client_info");
 			return data.get(String(appId))?.common?.icon ?? null;
 		} catch (reason) {
 			console.warn(`⚠️ Client icon of ${appId} is unavailable cause:\n${Error.from(reason)}`);
@@ -210,8 +208,7 @@ class SteamScreenshotSource extends ActivitySource<SteamPublishedFile, SteamPubl
 			uri.searchParams.set(key, value);
 		}
 		const response = await fetch(uri.href);
-		if (!response.ok) throw new Error(`${response.status}: ${response.statusText}`);
-		return await response.json();
+		return await response.ensure().json();
 	}
 
 	async *#fetchPaginatedFiles(page: number, count: number): AsyncIterable<SteamPublishedFile> {
