@@ -1,5 +1,36 @@
 [
 	{
+		"sha": "74960dbfdb7c75a3e9d062641f62db3c9573d9a5",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/vscode-quartz",
+		"repository": "vscode-quartz",
+		"platform": "GitHub",
+		"timestamp": 1798303867000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "1.3.3",
+		"tag_name": "1.3.3",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/adaptive-extender",
+		"repository": "adaptive-extender",
+		"platform": "GitHub",
+		"timestamp": 1798311587000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "1.4.3",
+		"tag_name": "1.4.3",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-cli-status-line",
+		"repository": "claude-cli-status-line",
+		"platform": "GitHub",
+		"timestamp": 1798311607000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
 		"package": "@eccs0103/claude-cli-status-line",
 		"version": "1.4.3",
 		"description": "Claude CLI status line command that renders workspace, git branch, model, rate limits and context window as an ANSI-colored line",
@@ -9,12 +40,39 @@
 		"$type": "NpmPublishActivity"
 	},
 	{
+		"sha": "91e538831d9624a94f99e0c0a5da7e85a5229865",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/applications",
+		"repository": "applications",
+		"platform": "GitHub",
+		"timestamp": 1798321355000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "bab9b290b754e5e79231c688c31d52106a2051a0",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1798339800000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "3526d35392a9e13dd770759f69ae5d40948062a7",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
 		"repository": "quartz",
 		"platform": "GitHub",
 		"timestamp": 1798339866000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "541d7322f3161a2aede840998df33e077fb6ba28",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1798339983000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -42,6 +100,15 @@
 		"repository": "quartz",
 		"platform": "GitHub",
 		"timestamp": 1798340145000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "c792dfb592764cdb379207ba9c2e0112f0cac7c8",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/adaptive-extender",
+		"repository": "adaptive-extender",
+		"platform": "GitHub",
+		"timestamp": 1798345030000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -81,5 +148,17 @@
 		"platform": "GitHub",
 		"timestamp": 1798347786000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/1bf6954f2096773968b91b8aa9aeae0573b19264.jpg",
+		"title": "Homecoming",
+		"description": "Visit Dawn's home",
+		"url": "https://steamcommunity.com/stats/1592280/achievements",
+		"cover": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1592280/91f1e4b6f64b953bd8854b0bcef5cc05f8696d81.ico",
+		"game": "Selaco",
+		"webpage": "https://store.steampowered.com/app/1592280",
+		"platform": "Steam",
+		"timestamp": 1798393845000,
+		"$type": "SteamAchievementActivity"
 	}
 ]
