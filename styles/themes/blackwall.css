@@ -1,4 +1,4 @@
-:where(:root[data-theme="blackwall"]) {
+:where(:root[data-palette="blackwall"]) {
 	/* Main */
 
 	--color-main: rgb(24, 6, 11);

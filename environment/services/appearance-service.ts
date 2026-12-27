@@ -31,7 +31,7 @@ export class AppearanceService {
 	}
 
 	apply(): void {
-		document.documentElement.dataset["theme"] = this.theme;
+		document.documentElement.dataset["palette"] = this.theme;
 	}
 
 	async next(): Promise<void> {
