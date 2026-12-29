@@ -724,15 +724,6 @@
 		"$type": "GitHubPublicActivity"
 	},
 	{
-		"sha": "3a45c1b089b8f626aca665c53c3a77128e0d7e8f",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795822009000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "3d847052e0c52bdaa08085e488ad06d362711ed2",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/visualizer",
@@ -940,6 +931,15 @@
 		"repository": "quartz",
 		"platform": "GitHub",
 		"timestamp": 1796157495000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "4c3085fffff39c9daa93d183ba72cdd3bdfa23ae",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157502000,
 		"$type": "GitHubPushActivity"
 	}
 ]
