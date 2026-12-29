@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "e363c183ed6e5753d61057a3d1415f4eb934e066",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1798303188000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "ec9b31f322b4e212b371edb7f76c476e10071d88",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1798303189000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "b41a68b508ad52a8bc2dc0873d0c7dd9c6689a23",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/shortcuts",
@@ -594,5 +576,16 @@
 		"platform": "GitHub",
 		"timestamp": 1798505233000,
 		"$type": "GitHubPushActivity"
+	},
+	{
+		"title": "3.12.0",
+		"tag_name": "3.12.0",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1798564223000,
+		"$type": "GitHubReleaseActivity"
 	}
 ]

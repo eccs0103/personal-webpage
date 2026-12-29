@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "6cdf155cfa8cc95fc3f5e32f482e6c85ddc02b76",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157508000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "bcc4a779841f61787f18206e05ca1bb573c0315e",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157513000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "2f55b53dc9528fe780eaf31bc4f4b5e9b37a9689",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -973,6 +955,24 @@
 		"repository": "personal-webpage",
 		"platform": "GitHub",
 		"timestamp": 1798303185000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "e363c183ed6e5753d61057a3d1415f4eb934e066",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cheatsheet",
+		"repository": "cheatsheet",
+		"platform": "GitHub",
+		"timestamp": 1798303188000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "ec9b31f322b4e212b371edb7f76c476e10071d88",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1798303189000,
 		"$type": "GitHubPushActivity"
 	}
 ]
