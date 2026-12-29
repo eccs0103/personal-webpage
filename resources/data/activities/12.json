@@ -558,6 +558,24 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
+		"sha": "add44359f8158b6a22f852c282bf921c6cd79f26",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1798454125000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "85c921da71d9ad26d96dd1f92c856a0c80d6bfb0",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/personal-webpage",
+		"repository": "personal-webpage",
+		"platform": "GitHub",
+		"timestamp": 1798456379000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"number": 346,
 		"title": "False \"CSS selector not found\" for nested selector lists with `&`",
 		"issue_url": "https://github.com/ecmel/vscode-html-css/issues/346",
@@ -567,5 +585,14 @@
 		"platform": "GitHub",
 		"timestamp": 1798484464000,
 		"$type": "GitHubIssueOpenActivity"
+	},
+	{
+		"sha": "3487347beb4efb8a4119a7bc00ca680b5c318841",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1798505233000,
+		"$type": "GitHubPushActivity"
 	}
 ]
