@@ -1,36 +1,5 @@
 [
 	{
-		"title": "0.7.0",
-		"tag_name": "0.7.0",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796158779000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"title": "0.8.1",
-		"tag_name": "0.8.1",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796159165000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
-		"sha": "96df9cd3b0abeeaa23a452030ce3bc052a777dc8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1796248183000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "b74254236befbdc6867c94b0aad1ce1515d75ab0",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/cheatsheet",
@@ -973,6 +942,33 @@
 		"repository": "shortcuts",
 		"platform": "GitHub",
 		"timestamp": 1798303192000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "316fb0febd87fbc3dc14754997616310cd8a9ee0",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cli-navigator",
+		"repository": "cli-navigator",
+		"platform": "GitHub",
+		"timestamp": 1798303195000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "877c7d0e2fb1aa5a4505f1554c9b811dd89aa65d",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-cli-status-line",
+		"repository": "claude-cli-status-line",
+		"platform": "GitHub",
+		"timestamp": 1798303196000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "077f41e6c84f29d3d1bc7ff2a9dce436f0ac771d",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1798303843000,
 		"$type": "GitHubPushActivity"
 	}
 ]
