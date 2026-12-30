@@ -742,17 +742,6 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"title": "3.10.0",
-		"tag_name": "3.10.0",
-		"is_prerelease": false,
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/visualizer",
-		"repository": "visualizer",
-		"platform": "GitHub",
-		"timestamp": 1795975665000,
-		"$type": "GitHubReleaseActivity"
-	},
-	{
 		"icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1091500/b7512099ad421258b91b49ab12d46ffd2bb948da.jpg",
 		"title": "It's Elementary",
 		"description": "Complete all gigs and NCPD Scanner Hustles in Watson.",
@@ -940,6 +929,15 @@
 		"repository": "quartz",
 		"platform": "GitHub",
 		"timestamp": 1796157513000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "2f55b53dc9528fe780eaf31bc4f4b5e9b37a9689",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1796157518000,
 		"$type": "GitHubPushActivity"
 	}
 ]

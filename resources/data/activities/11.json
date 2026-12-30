@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "2f55b53dc9528fe780eaf31bc4f4b5e9b37a9689",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796157518000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"title": "0.7.0",
 		"tag_name": "0.7.0",
 		"is_prerelease": false,
@@ -973,6 +964,15 @@
 		"repository": "elements",
 		"platform": "GitHub",
 		"timestamp": 1798303189000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "b41a68b508ad52a8bc2dc0873d0c7dd9c6689a23",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/shortcuts",
+		"repository": "shortcuts",
+		"platform": "GitHub",
+		"timestamp": 1798303192000,
 		"$type": "GitHubPushActivity"
 	}
 ]

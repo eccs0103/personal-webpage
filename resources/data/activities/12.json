@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "b41a68b508ad52a8bc2dc0873d0c7dd9c6689a23",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/shortcuts",
-		"repository": "shortcuts",
-		"platform": "GitHub",
-		"timestamp": 1798303192000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "316fb0febd87fbc3dc14754997616310cd8a9ee0",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/cli-navigator",
