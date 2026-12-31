@@ -1,14 +1,5 @@
 [
 	{
-		"sha": "5cb407dbc3b5a6d80d1b5a72b48dbfd3398260fc",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/quartz",
-		"repository": "quartz",
-		"platform": "GitHub",
-		"timestamp": 1796324808000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "616d3942384162860362773615a47aedd7c6191f",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/quartz",
@@ -969,6 +960,15 @@
 		"repository": "personal-webpage",
 		"platform": "GitHub",
 		"timestamp": 1798309928000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "91b8618a5111948144c054676d3a9e7720821012",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-cli-status-line",
+		"repository": "claude-cli-status-line",
+		"platform": "GitHub",
+		"timestamp": 1798311537000,
 		"$type": "GitHubPushActivity"
 	}
 ]
