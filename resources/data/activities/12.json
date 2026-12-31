@@ -1,32 +1,5 @@
 [
 	{
-		"sha": "0d439504f35e2c588204ed7649088e090711d32a",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1798303846000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "3a7b441d771adf2b4da700d3616ced256e4e3f65",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1798303850000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "c1de8dee097c507e6cb5613d33583b54ec6b08b9",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/claude-cli-status-line",
-		"repository": "claude-cli-status-line",
-		"platform": "GitHub",
-		"timestamp": 1798303864000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "74960dbfdb7c75a3e9d062641f62db3c9573d9a5",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -568,6 +541,24 @@
 		"repository": "applications",
 		"platform": "GitHub",
 		"timestamp": 1798586061000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "39b73758dd8687e08485f5e4647766b5537f9603",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cli-navigator",
+		"repository": "cli-navigator",
+		"platform": "GitHub",
+		"timestamp": 1798586080000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "fcc087acd280a19272101f573295d8c18f3d234e",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1798587169000,
 		"$type": "GitHubPushActivity"
 	},
 	{

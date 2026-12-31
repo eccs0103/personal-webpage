@@ -757,24 +757,6 @@
 		"$type": "SteamAchievementActivity"
 	},
 	{
-		"sha": "bffef8de7fa7f47188a8842a385302b44654df34",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795988551000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "7e8afdeae8d29dbb35653ee4fbe39c63ff04b4b9",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/elements",
-		"repository": "elements",
-		"platform": "GitHub",
-		"timestamp": 1795988556000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "cabdae80017c3b90659a7688fb02aca06a4cff4a",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/vscode-quartz",
@@ -799,15 +781,6 @@
 		"repository": "vscode-quartz",
 		"platform": "GitHub",
 		"timestamp": 1796047433000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "1101c112be43c8f4351650172c2c5f49a40428d5",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1796047437000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -938,6 +911,33 @@
 		"repository": "personal-webpage",
 		"platform": "GitHub",
 		"timestamp": 1796248183000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "b74254236befbdc6867c94b0aad1ce1515d75ab0",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/cheatsheet",
+		"repository": "cheatsheet",
+		"platform": "GitHub",
+		"timestamp": 1796248762000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "47e58cb2849aeac72e3abf959cf5d062ee0fad8d",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1796249268000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "4f190e715bca4dfa919bb6844ff55d0e5a203093",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/elements",
+		"repository": "elements",
+		"platform": "GitHub",
+		"timestamp": 1796250297000,
 		"$type": "GitHubPushActivity"
 	}
 ]
