@@ -1,23 +1,5 @@
 [
 	{
-		"sha": "74960dbfdb7c75a3e9d062641f62db3c9573d9a5",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/vscode-quartz",
-		"repository": "vscode-quartz",
-		"platform": "GitHub",
-		"timestamp": 1798303867000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "83d1b4581c84a95842684945b61d38fe228f2fb4",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/personal-webpage",
-		"repository": "personal-webpage",
-		"platform": "GitHub",
-		"timestamp": 1798309928000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "91b8618a5111948144c054676d3a9e7720821012",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/claude-cli-status-line",
@@ -535,6 +517,15 @@
 		"$type": "GitHubReleaseActivity"
 	},
 	{
+		"sha": "6e77192de6fc5c24668e343ea5fbe3c88a9c5609",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/visualizer",
+		"repository": "visualizer",
+		"platform": "GitHub",
+		"timestamp": 1798586043000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "8c1fef643f5e0f8760b1ef2f184da4157bd94982",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/applications",
@@ -553,12 +544,30 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
+		"sha": "2cd0d20425132c69263090e0d74ae98066f65ea2",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/adaptive-extender",
+		"repository": "adaptive-extender",
+		"platform": "GitHub",
+		"timestamp": 1798586091000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"sha": "fcc087acd280a19272101f573295d8c18f3d234e",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/claude-plugins",
 		"repository": "claude-plugins",
 		"platform": "GitHub",
 		"timestamp": 1798587169000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "96d31b3a93251ed439da1bb940cfc36553121e91",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/claude-plugins",
+		"repository": "claude-plugins",
+		"platform": "GitHub",
+		"timestamp": 1798589509000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -577,6 +586,24 @@
 		"repository": "quartz",
 		"platform": "GitHub",
 		"timestamp": 1798598891000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "7b6a4a9057edd8fd0e482d4d8699f6fb3f4e9131",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/quartz",
+		"repository": "quartz",
+		"platform": "GitHub",
+		"timestamp": 1798653896000,
+		"$type": "GitHubPushActivity"
+	},
+	{
+		"sha": "71db64b9f54417752a5270e79111683a732da6af",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/applications",
+		"repository": "applications",
+		"platform": "GitHub",
+		"timestamp": 1798662505000,
 		"$type": "GitHubPushActivity"
 	}
 ]
