@@ -165,30 +165,12 @@
 		"$type": "GitHubPushActivity"
 	},
 	{
-		"sha": "0d439504f35e2c588204ed7649088e090711d32a",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1798303846000,
-		"$type": "GitHubPushActivity"
-	},
-	{
 		"sha": "83d1b4581c84a95842684945b61d38fe228f2fb4",
 		"username": "eccs0103",
 		"url": "https://github.com/eccs0103/personal-webpage",
 		"repository": "personal-webpage",
 		"platform": "GitHub",
 		"timestamp": 1798309928000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "91b8618a5111948144c054676d3a9e7720821012",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/claude-cli-status-line",
-		"repository": "claude-cli-status-line",
-		"platform": "GitHub",
-		"timestamp": 1798311537000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -207,24 +189,6 @@
 		"repository": "visualizer",
 		"platform": "GitHub",
 		"timestamp": 1798339337000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "337270b29d5ca034b090abab8f2f6fddbb70e6e8",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/applications",
-		"repository": "applications",
-		"platform": "GitHub",
-		"timestamp": 1798339342000,
-		"$type": "GitHubPushActivity"
-	},
-	{
-		"sha": "ada45753bf7056e3101248f202940c5ac9e15515",
-		"username": "eccs0103",
-		"url": "https://github.com/eccs0103/cheatsheet",
-		"repository": "cheatsheet",
-		"platform": "GitHub",
-		"timestamp": 1798339347000,
 		"$type": "GitHubPushActivity"
 	},
 	{
@@ -753,6 +717,15 @@
 		"$type": "GitHubForkActivity"
 	},
 	{
+		"name": "respect-my-desktop",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/windhawk-mods",
+		"repository": "windhawk-mods",
+		"platform": "GitHub",
+		"timestamp": 1798775002000,
+		"$type": "GitHubCreateBranchActivity"
+	},
+	{
 		"number": 9573,
 		"title": "#9573",
 		"request_url": "https://github.com/ramensoftware/windhawk-mods/pull/9573",
@@ -884,6 +857,15 @@
 		"$type": "GitHubReleaseActivity"
 	},
 	{
+		"sha": "8e08ecf54af8c5c5d47acd722222ede17aea49c8",
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/windhawk-mods",
+		"repository": "windhawk-mods",
+		"platform": "GitHub",
+		"timestamp": 1798849934000,
+		"$type": "GitHubPushActivity"
+	},
+	{
 		"title": "1.0.9",
 		"tag_name": "1.0.9",
 		"is_prerelease": false,
@@ -914,6 +896,17 @@
 		"repository": "respect-the-opener",
 		"platform": "GitHub",
 		"timestamp": 1798852665000,
+		"$type": "GitHubReleaseActivity"
+	},
+	{
+		"title": "1.2.8",
+		"tag_name": "1.2.8",
+		"is_prerelease": false,
+		"username": "eccs0103",
+		"url": "https://github.com/eccs0103/respect-my-desktop",
+		"repository": "respect-my-desktop",
+		"platform": "GitHub",
+		"timestamp": 1798855191000,
 		"$type": "GitHubReleaseActivity"
 	}
 ]
